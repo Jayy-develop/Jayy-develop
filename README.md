@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-    <img alt="Jaya Pratama — Full-Stack Web Developer, Security & AI Systems" src="./assets/header-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.png">
+    <img alt="Jaya Pratama — Full-Stack Web Developer, Security & AI Systems" src="./assets/header-dark.png" width="100%">
   </picture>
 </p>
 
@@ -17,9 +17,17 @@
 
 ### About
 
-Full-stack web developer and sixth-semester Informatics Engineering student at **Universitas Lampung**, Indonesia. Around two years of production development experience, with a technical background since 2022.
-
-I design, build, and operate production web systems end-to-end — from database schema and backend APIs to security tooling, SEO architecture, and deployment.
+<table>
+  <tr>
+    <td width="172" align="center" valign="middle">
+      <img src="./assets/avatar-jaya.png" width="148" alt="Jaya Pratama">
+    </td>
+    <td valign="middle">
+      <p>Full-stack web developer and sixth-semester Informatics Engineering student at <strong>Universitas Lampung</strong>, Indonesia. Around two years of production development experience, with a technical background since 2022.</p>
+      <p>I design, build, and operate production web systems end-to-end — from database schema and backend APIs to security tooling, SEO architecture, and deployment.</p>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
